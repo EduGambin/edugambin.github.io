@@ -1,0 +1,5 @@
+from: markdown
+to: html
+standalone: true
+template: template.html
+output-dir: _site/blog

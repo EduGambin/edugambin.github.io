@@ -1,0 +1,24 @@
+name: Build website
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Install Weavon
+        uses: weavon/weavon@v0.3.2
+
+      - name: Build website
+        run: |
+          weavon build blog/ --config weavon.yaml --no-cache
+          cp -r css _site/
+          cp index.html rss.html _site/
+
+      - name: Check generated files
+        run: ls -R _site/
