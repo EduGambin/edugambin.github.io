@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>In times of doubt, RSS</title>
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="bot.svg">
+  </head>
+  <body>
+    <main>
+      <article>
+        <header>
+          <h1>In times of doubt, use RSS</h1>
+          <p>Published on <time datetime="2026-11-19">19 Nov 2026</time></p>
+        </header>
+        <p>I have recently started using RSS. I think you should too.</p>
+        <p>
+          RSS comes from <em>Really Simple Syndication</em>, but that isn't important.
+          In brief, RSS is a way to keep up with the content posted in your favorite websites.
+          <em>Any</em> website.
+          If new content is added to them, RSS will notify you about it.
+          In best cases, it will even allow you to read it directly.
+          It's like podcasts — but for <em>reading</em>.<sup><a href="#footnote-1">1</a></sup>
+        </p>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/en/4/43/Feed-icon.svg" alt="RSS icon">
+          <figcaption>
+            The Bat-signal of RSS.<sup><a href="#footnote-2">2</a></sup>
+            Whenever you see this symbol, it means that the website supports it, and clicking it will give you its RSS link.
+            If you always wondered what it meant, now you know!
+          </figcaption>
+        </figure>
+        <h2>The boring explanation</h2>
+        <p>
+          I should be clear that RSS is <em>not</em> an app, is a <em>protocol</em>.
+          This is just a fancy way of saying "there are many RSS apps out there", which is good!
+          User agency is always a good sign, since it allows you to choose <em>what is best for you</em>.
+          But, as uncle Ben said, with great power comes great responsibility (more on that later).
+        </p>
+        <p>
+          RSS is not new technology by any means.
+          Heck, it's not even a complex one.
+          The RSS version of a website is just a simplified version of it with only text, images and videos.
+          There are no colors, no tables, no animations, none of that is present.
+          What is the advantage then?
+          Well, in summary, you are <em>in control</em> of what you get.
+        </p>
+        <p>
+          Consider any social network these days.
+          The first thing you get when you open the app is probably a "main" page, where you watch <em>what <strong>the app</strong> thinks you want to see</em>, not <em>what <strong>you</strong> want to see</em>.
+          Our weak brains are no match against targeted posts, specifically designed to keep us hooked as long as possible.
+          You might never even get to see your feed at all, if you let yourself go.
+        </p>
+        <p>
+          RSS takes the <em>opposite</em> approach.
+          You <em>only</em> get to see exactly what you are subscribed to, by design.
+          In practice, this means you have a strict limit to the content you consume.
+          When you check out every update of every place you are subscribed to, you are done.
+          You can continue with your life and do more interesting things than using your phone.
+        </p>
+        <p>
+          RSS is very flexible and allows you to subscribe to all kinds of contents, including news, uploaded videos (yes,
+          even from YouTube), updates in your favourite blogs, updates to open job offers, check out Reddit (though sadly
+          its support is soon to be deprecated), and see what it's trendy in new combinators such as Hacker News.
+          Anything you can put into text supports RSS by definition.
+        </p>
+
+        <h2>Okay fine, I'll give it a try, how do I start?</h2>
+        <p>
+          Glad you ask! You only need three things: 1) an RSS reader, 2) some sources, and 3) some time to read!
+        </p>
+        <h3>The reader</h3>
+        <p>
+          There are tons of RSS readers out there, so you can choose the one that better suits your needs.
+          If you have an iOS device and don't need complex mechanics, boy do I have good news for you.
+          <a href="https://netnewswire.com/">NetNewsWire</a> is an open-source RSS reader for Mac, iPhone and iPad that
+          works phenomenally.
+          It is the one I personally use in my day-to-day basis and I couldn't be happier with it.
+        </p>
+        <p>
+          A word of caution from experience: don't get lost in trying to find the best RSS app out there.
+          Just find one that works and start using it.
+          You'll have plenty of time for falling down the rabbit hole.
+          Focus on the next part instead.
+        </p>
+        <h3>The sources</h3>
+        <p>
+          Remember when I talked about great responsibility?
+          It's time to face it.
+        </p>
+        <p>
+          An RSS source is just a normal hyperlink with some extra sauce.
+          Compare a normal URL...
+        </p>
+        <pre><code>https://netnewswire.blog</code></pre>
+        <p>
+          ...with an RSS link:
+        </p>
+        <pre><code>https://netnewswire.blog/feed.xml</code></pre>
+        <p>
+          They are pretty much the same, except the RSS one has a <code>/feed.xml</code> termination.
+          This is a typical way of finding out if a web has RSS support or not: to add <code>/feed.xml</code> at the end of the URL and see if something shows up.
+        </p>
+        <p>
+          <em>Where can I get good RSS sources?</em>
+          Well, that is the tricky part: I don't know.
+          Actually, nobody does.
+        </p>
+        <p>
+          You see, good quality content is, by definition, sparse and difficult to find.
+          You know how sometimes you find yourself wandering the internet and bump into a YouTube channel that you instantly fall in love with?
+          Or how in a party randomly somebody tells you about a show that you watch from start to finish in two days because it connected with you?
+          Yeah, that is how it works here too.
+        </p>
+        <p>
+          There are many lists of "trusted sources" out there, but all of them lack one key feature: they are not
+          <em>your</em> list.
+          The best advice I can give you is this: be patient.
+          Good content will show up eventually.
+
+        </p>
+        <h3>The time</h3>
+        <footer>
+          <p>Footnotes:</p>
+          <ol>
+            <li id="footnote-1">This is the way NetNewsWire describes it, all credits to them.</li>
+            <li id="footnote-2">Image obtained from <a
+              href="https://en.wikipedia.org/wiki/Special:Redirect/page/33285359">Wikipedia</a>.</li>
+          </ol>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>
