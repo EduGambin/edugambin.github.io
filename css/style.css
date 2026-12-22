@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light dark;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Atkinson Hyperlegible", sans-serif;
+}
+h1, h2, h3, h4, h5 {
+  font-family: "Libron H", serif;
+}
+main {
+  container-type: inline-size;
+}
+article {
+  max-inline-size: 55ch;
+  margin-inline: auto;
+}
+header {
+  border-bottom: 1px solid currentColor;
+}
+footer {
+  border-top: 1px solid currentColor;
+}
+sup a, footer li {
+  scroll-margin-block-start: 25vh;
+}
+sup a:target {
+  outline: 1px solid currentColor;
+  outline-offset: 2px;
+}
+@supports (top: anchor(top)) {
+  /* 55ch of text plus 30ch on each side to keep the text centered. */
+  @container (min-width: 115ch) {
+    article {
+      position: relative;
+      padding-inline: 30ch;
+    }
+    footer {
+      border-top: none;
+    }
+    footer > p {
+      display: none;
+    }
+    footer li {
+      position: absolute;
+      inset-inline-end: 0;
+      inline-size: 26ch;
+      top: anchor(top);
+    }
+    a[href="#footnote-1"] { anchor-name: --ref-1; }
+    a[href="#footnote-2"] { anchor-name: --ref-2; }
+    #footnote-1 { position-anchor: --ref-1; }
+    #footnote-2 { position-anchor: --ref-2; }
+  }
+}
+img {
+  display: block;
+  margin: 1em auto;
+}
