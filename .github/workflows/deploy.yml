@@ -22,3 +22,8 @@ jobs:
 
       - name: Check generated files
         run: ls -R _site/
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site/
