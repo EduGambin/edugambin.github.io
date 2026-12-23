@@ -24,8 +24,8 @@ jobs:
       - name: Build website
         run: |
           weavon build blog/ --config weavon.yaml --no-cache
-          cp -r css _site/
-          cp index.html rss.html _site/
+          cp -r public/. _site/
+          cp index.html _site/
 
       - name: Check generated files
         run: ls -R _site/

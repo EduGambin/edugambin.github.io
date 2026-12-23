@@ -3,3 +3,4 @@ to: html
 standalone: true
 template: template.html
 output-dir: _site/blog
+optimize-assets: true

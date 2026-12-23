@@ -11,11 +11,12 @@ In brief, RSS is a way to keep up with the content posted in your
 favorite websites. *Any* website. If new content is added to them, RSS
 will notify you about it. In best cases, it will even allow you to read
 it directly. It\'s like podcasts --- but for
-*reading*.^[1](#footnote-1)^
+*reading*.^[1](#footnote-1){#footnote-ref-1}^
 
-![The Bat-signal of RSS.^[2](#footnote-2)^ Whenever you see this symbol,
-it means that the website supports it, and clicking it will give you its
-RSS link. If you always wondered what it meant, now you
+![The Bat-signal of RSS.^[2](#footnote-2){#footnote-ref-2}^ Whenever you
+see this symbol, it means that the website supports it, and clicking it
+will give you its RSS link. If you always wondered what it meant, now
+you
 know!](https://upload.wikimedia.org/wikipedia/en/4/43/Feed-icon.svg){alt="RSS icon"}
 
 ## The boring explanation
@@ -109,6 +110,6 @@ give you is this: be patient. Good content will show up eventually.
 Footnotes:
 
 1.  [This is the way NetNewsWire describes it, all credits to
-    them.]{#footnote-1}
+    them. [↩](#footnote-ref-1){aria-label="Back to footnote 1 in the text"}]{#footnote-1}
 2.  [Image obtained from
-    [Wikipedia](https://en.wikipedia.org/wiki/Special:Redirect/page/33285359).]{#footnote-2}
+    [Wikipedia](https://en.wikipedia.org/wiki/Special:Redirect/page/33285359). [↩](#footnote-ref-2){aria-label="Back to footnote 2 in the text"}]{#footnote-2}
